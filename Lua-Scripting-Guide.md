@@ -19,7 +19,7 @@ Notable differences:
  - missing modules: `bit`, `event`, `forms`, `genesis`, `LuaCanvas`, `memorysavestate`, `movie`, `nds`, `nes`, `snes`, `SQL`, `tastudio`, `userdata`
  - missing functions: `console.clear(), console.getluafunctionslist()`, `gameinfo....()`, `gui...()`, `emu...()`, `memory...()`, `comm....()`
  - functions with missing optional args: `gui.draw...()`
- - added functions not in Bizhawk: `gameinfo.getrompath()`
+ - added functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`
 
 > [!TIP]
 > Example function to detect current emulator: [code](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua#L20)
