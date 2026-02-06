@@ -27,7 +27,7 @@ Notable differences:
 
 To debug a script, run RetroArch from a terminal/console to view stdout and stderr messages.
 
-Because the API is largely compatible, you can also load your scripts in BizHawk and use its [Lua Interactive Console](https://user-images.githubusercontent.com/3189725/230704041-a9c61cec-b983-4651-8569-1cf2e267d32c.png) as a playground for testing and practice.
+Since the API is mostly compatible, you can also load your scripts in BizHawk and use its [Lua Interactive Console](https://user-images.githubusercontent.com/3189725/230704041-a9c61cec-b983-4651-8569-1cf2e267d32c.png) as a playground for testing and practice.
 
 
 # Example scripts
