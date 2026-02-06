@@ -13,7 +13,7 @@ The API is mostly compatible with Bizhawk. Use [this page as reference](https://
 Notable differences:
 
  - missing modules: `bit`, `event`, `forms`, `genesis`, `LuaCanvas`, `memorysavestate`, `movie`, `nds`, `nes`, `snes`, `SQL`, `tastudio`, `userdata`
- - missing functions: `console.clear(), console.getluafunctionslist()`, `gameinfo....()`, `gui...()`, `emu...()`, `memory...()`, `comm....()`
+ - missing functions: `console.clear(), console.getluafunctionslist()`, `gameinfo....()`, `gui...()`, `emu.poweron()`, `emu.loadrom()`, `memory...()`, `comm....()`
  - functions with missing optional args: `gui.draw...()`
  - added functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`
 
