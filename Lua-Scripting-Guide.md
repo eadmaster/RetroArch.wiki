@@ -1,13 +1,14 @@
 # How to load a script
 
-- **Method 1**: save next to the content to run with. E.g.: `Momotarou Katsugeki (Japan).pce` -> `Momotarou Katsugeki (Japan).lua`. The script will autostart when the content is loaded with any core.
-- **Method 2**: global script saved in `$HOME/.config/retroarch/system/autostart.lua`. It will autostart with any content loaded.
+- **Method 1 (Content-Specific)**: Save the script in the same folder as your ROM with a matching filename. E.g.: `Momotarou Katsugeki (Japan).pce` -> `Momotarou Katsugeki (Japan).lua`. The script will autostart when the content is loaded with any core.
+- **Method 2 (Global)**: Save your script as `$HOME/.config/retroarch/system/autostart.lua`. This script will run automatically with any content.
 
 > [!TIP]
 > You can combine multiple scripts with `dofile()/loadfile()/require()`
 
 > [!TIP]
-> To debug scripts, run RetroArch from a console to see the `print()` outputs.
+> To debug scripts, run RetroArch from a terminal/console to view `print()` output.
+
 
 # Functions Reference
 
@@ -28,7 +29,7 @@ Notable differences:
 
 # Example scripts
 
- - General example to test most features: [example.lua](https://github.com/eadmaster/RetroArch/releases/download/lua-test-builds/example.lua)
- - [RetroGuides](https://github.com/eadmaster/RetroGuides/blob/main/RetroGuides.lua), render text from txt files
+ - Generic test script covering most features: [example.lua](https://github.com/eadmaster/RetroArch/releases/download/lua-test-builds/example.lua)
+ - [RetroGuides](https://github.com/eadmaster/RetroGuides/blob/main/RetroGuides.lua), read and render text from local txt files
  - [RetroSubs](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua), render subtitles based on memory context
- - [RetroHiscores](https://github.com/eadmaster/RetroHiscores/blob/master/RetroHiscores.lua), port of the [MAME hiscore plugin](https://github.com/borgar/mame-hiscores).
+ - [RetroHiscores](https://github.com/eadmaster/RetroHiscores/blob/master/RetroHiscores.lua), a port of the [MAME hiscore plugin](https://github.com/borgar/mame-hiscores).
