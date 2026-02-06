@@ -6,10 +6,6 @@
 > [!TIP]
 > You can combine multiple scripts with `dofile()/loadfile()/require()`
 
-> [!TIP]
-> To debug scripts, run RetroArch from a terminal/console to view `print()` output.
-
-
 # Functions Reference
 
 The API is mostly compatible with Bizhawk. Use [this page as reference](https://tasvideos.org/Bizhawk/LuaFunctions).
@@ -26,6 +22,13 @@ Notable differences:
 
 > [!TIP]
 > Check the [source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c#L1467) as additional reference of missing functions/features.
+
+# Debugging scripts
+
+To debug a script, run RetroArch from a terminal/console to view stdout and stderr messages.
+
+Because the API is largely compatible, you can also load your scripts in BizHawk and use its [Lua Interactive Console](https://user-images.githubusercontent.com/3189725/230704041-a9c61cec-b983-4651-8569-1cf2e267d32c.png) as a playground for testing and practice.
+
 
 # Example scripts
 
