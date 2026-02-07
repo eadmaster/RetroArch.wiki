@@ -6,6 +6,15 @@
 > [!TIP]
 > You can combine multiple scripts with `dofile()/loadfile()/require()`
 
+> [!TIP]
+> Each script must have an infinite loop like this, or it will exit immediately:
+> ```lua
+> while true do
+>      -- ...
+>    emu.frameadvance();
+> end
+> ```
+
 # Functions Reference
 
 The API is mostly compatible with Bizhawk. Use [this page as reference](https://tasvideos.org/Bizhawk/LuaFunctions).
