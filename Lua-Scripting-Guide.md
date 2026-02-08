@@ -6,14 +6,24 @@
 > [!TIP]
 > You can combine multiple scripts with `dofile()/loadfile()/require()`
 
-> [!NOTE]
-> Each script must have an infinite loop like this, or it will exit immediately:
-> ```lua
-> while true do
->      -- ...
->    emu.frameadvance();
-> end
-> ```
+# General structure
+
+```lua
+-- Global vars and functions declarations
+local foo = "hello"
+local bar = 1
+
+function foo_bar()
+   -- ...
+end
+
+while true do
+   -- main loop, executed once per frame
+   -- without this loop the script will terminate immediately!
+   -- ...
+   emu.frameadvance();
+end
+```
 
 # Functions Reference
 
@@ -32,16 +42,16 @@ Notable differences:
 > [!TIP]
 > Check the [source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
 
-# Debugging scripts
+# Debugging
 
 To debug a script, run RetroArch from a terminal/console to view stdout and stderr messages.
 
 Since the API is mostly compatible, you can also load your scripts in BizHawk and use its [Lua Interactive Console](https://user-images.githubusercontent.com/3189725/230704041-a9c61cec-b983-4651-8569-1cf2e267d32c.png) as a playground for testing and practice.
 
 
-# Example scripts
+# Examples
 
- - Generic test script covering most features: [example.lua](https://github.com/eadmaster/RetroArch/releases/download/lua-test-builds/example.lua)
+ - Generic test script covering most available features: [example.lua](https://github.com/eadmaster/RetroArch/releases/download/lua-test-builds/example.lua)
  - [RetroGuides](https://github.com/eadmaster/RetroGuides/blob/main/RetroGuides.lua), read and render text from local txt files
  - [RetroSubs](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua), render subtitles based on memory context
  - [RetroHiscores](https://github.com/eadmaster/RetroHiscores/blob/master/RetroHiscores.lua), a port of the [MAME hiscore plugin](https://github.com/borgar/mame-hiscores).
