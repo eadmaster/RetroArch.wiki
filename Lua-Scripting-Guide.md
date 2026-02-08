@@ -33,11 +33,14 @@ Notable differences:
 
  - missing modules: `bit`, `event`, `forms`, `genesis`, `LuaCanvas`, `memorysavestate`, `movie`, `nds`, `nes`, `snes`, `SQL`, `tastudio`, `userdata`
  - missing functions: `console.clear(), console.getluafunctionslist()`, `gameinfo....()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `emu.poweron()`, `emu.loadrom()`, `memory...()`, `comm....()`
- - functions with missing optional args: `gui.draw...()`
  - added functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`
  - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses MD5 for CD-based systems, SHA1 for ROM-based systems.
- - `console....()` only accepts strings
- - `comm_http...()` send non-blocking requests, but there is no way to get the response body currently
+ - `console....()` functions only accepts strings
+ - `gui.draw...()` functions does not support the `surfacename` arg
+ - `joypad.get()` can only read controller 1
+ - `client.getconfig()` only supports a few settings
+ - `comm_http...()` functions send non-blocking requests, but there is no way to get the response body. 
+
 
 > [!TIP]
 > Example function to detect the current emulator: [code](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua#L20)
