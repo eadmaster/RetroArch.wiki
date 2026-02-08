@@ -9,7 +9,7 @@
 # General structure
 
 ```lua
--- Global vars and functions declarations
+-- Global vars and functions definitions
 local foo = "hello"
 local bar = 1
 
@@ -35,16 +35,19 @@ Notable differences:
  - missing functions: `console.clear(), console.getluafunctionslist()`, `gameinfo....()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `emu.poweron()`, `emu.loadrom()`, `memory...()`, `comm....()`
  - functions with missing optional args: `gui.draw...()`
  - added functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`
+ - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses MD5 for CD-based systems, SHA1 for ROM-based systems.
+ - `console....()` only accepts strings
+ - `comm_http...()` send non-blocking requests, but there is no way to get the response body currently
 
 > [!TIP]
-> Example function to detect current emulator: [code](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua#L20)
+> Example function to detect the current emulator: [code](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua#L20)
 
 > [!TIP]
 > Check the [source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
 
 # Debugging
 
-To debug a script, run RetroArch from a terminal/console to view stdout and stderr messages.
+To debug a script, run RetroArch from a terminal to view stdout and stderr messages.
 
 Since the API is mostly compatible, you can also load your scripts in BizHawk and use its [Lua Interactive Console](https://user-images.githubusercontent.com/3189725/230704041-a9c61cec-b983-4651-8569-1cf2e267d32c.png) as a playground for testing and practice.
 
