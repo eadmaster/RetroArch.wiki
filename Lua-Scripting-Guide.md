@@ -30,7 +30,7 @@ Notable differences:
 > Example function to detect current emulator: [code](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua#L20)
 
 > [!TIP]
-> Check the [source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c#L1467) as additional reference of missing functions/features.
+> Check the [source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
 
 # Debugging scripts
 
