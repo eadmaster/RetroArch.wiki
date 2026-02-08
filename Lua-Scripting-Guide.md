@@ -6,7 +6,7 @@
 > [!TIP]
 > You can combine multiple scripts with `dofile()/loadfile()/require()`
 
-> [!TIP]
+> [!NOTE]
 > Each script must have an infinite loop like this, or it will exit immediately:
 > ```lua
 > while true do
