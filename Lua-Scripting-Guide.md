@@ -48,6 +48,31 @@ Notable differences:
 > [!TIP]
 > Check the [module source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
 
+## Memory domains
+
+Unlike Bizhawk all cores share the same memory domain names: `"Battery RAM", "RTC", "RAM", "VRAM", "ROM"`.
+
+However, these domains are not always available in all the cores, so use this check to prevent runtime errors:
+
+```lua
+-- check if the VRAM memory domain is available
+if(memory.getmemorydomainsize("VRAM") > 0) then
+    print("VRAM domain available")
+else
+    print("VRAM domain NOT available")
+end
+```
+
+To check all available memory domains for the current core:
+
+```lua
+for i, name in ipairs(memory.getmemorydomainlist()) do
+    print(i, name)
+    print("memory.getmemorydomainsize:");
+    print(memory.getmemorydomainsize(name));
+end
+```
+
 ## Sandbox mode
 
 All [Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also available.
