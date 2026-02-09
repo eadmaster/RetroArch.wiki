@@ -32,7 +32,7 @@ The emulator API is mostly compatible with Bizhawk. Use [this page as reference]
 Notable differences:
 
  - Missing modules: `bit`, `event`, `forms`, `genesis`, `LuaCanvas`, `memorysavestate`, `movie`, `nds`, `nes`, `snes`, `SQL`, `tastudio`, `userdata`
- - Missing functions: `console.clear(), console.getluafunctionslist()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `emu.poweron()`, `emu.loadrom()`; some `memory...()`, `gameinfo....()`, `comm....()`, `savestate...()` functions.
+ - Missing functions: `console.clear(), console.getluafunctionslist()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `emu.poweron()`, `emu.loadrom()`, `emu.yield()`; some `memory...()`, `gameinfo....()`, `comm....()`, `savestate...()` functions.
  - New functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`
  - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses SHA1 for ROM-based systems and MD5 for CD-based systems.
  - `console...()` functions only accepts strings
@@ -50,9 +50,9 @@ Notable differences:
 
 ## Memory domains
 
-Unlike Bizhawk all cores share the same memory domain names: `"Battery RAM", "RTC", "RAM", "VRAM", "ROM"`.
+Unlike Bizhawk, all cores share the same memory domain names: `"Battery RAM", "RTC", "RAM", "VRAM", "ROM"`.
 
-However, these domains are not always available in all the cores, so use this check to prevent runtime errors:
+However availability varies by core. Use this check to prevent runtime errors:
 
 ```lua
 -- check if the VRAM memory domain is available
@@ -65,7 +65,7 @@ else
 end
 ```
 
-To check all available memory domains for the current core:
+To list all available domains for the current core:
 
 ```lua
 for i, name in ipairs(memory.getmemorydomainlist()) do
@@ -75,9 +75,9 @@ end
 
 ## Sandbox mode
 
-All [Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also available.
+The full [Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also available.
 
-Some stdlib functions can be disabled via the compile-time macro `LUA_SCRIPTS_SANDBOXED`, to prevent executing malicious scripts.
+Some stdlib functions can be disabled via the compile-time macro `LUA_SCRIPTS_SANDBOXED`, to prevent the execution of malicious scripts.
 
 Sandboxed scripts are restricted to access files in the same folder of the current content.
 
