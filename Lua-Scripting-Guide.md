@@ -1,7 +1,7 @@
 # How to load a script
 
-- **Method 1 (Content-Specific)**: Save the script in the same folder as your ROM with a matching filename. E.g.: `Momotarou Katsugeki (Japan).pce` -> `Momotarou Katsugeki (Japan).lua`. The script will autostart when the content is loaded with any core.
-- **Method 2 (Global)**: Save your script as `$HOME/.config/retroarch/system/autostart.lua`. This script will run automatically with any content.
+- **Method 1 (Content-Specific)**: Save the script in the same folder as your ROM with a matching filename. E.g.: `Momotarou Katsugeki (Japan).pce` -> `Momotarou Katsugeki (Japan).lua`. The script will autostart when the content is loaded with any compatible core.
+- **Method 2 (Global)**: Save your script as `$HOME/.config/retroarch/system/autostart.lua`. This script will run automatically with any content and core.
 
 > [!TIP]
 > You can combine multiple scripts with `dofile()/loadfile()/require()`
@@ -32,7 +32,7 @@ The emulator API is mostly compatible with Bizhawk. Use [this page as reference]
 Notable differences:
 
  - Missing modules: `bit`, `event`, `forms`, `genesis`, `LuaCanvas`, `memorysavestate`, `movie`, `nds`, `nes`, `snes`, `SQL`, `tastudio`, `userdata`
- - Missing functions: `console.clear(), console.getluafunctionslist()`, `gameinfo....()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `emu.poweron()`, `emu.loadrom()`, `memory...()`, `comm....()`
+ - Missing functions: `console.clear(), console.getluafunctionslist()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `emu.poweron()`, `emu.loadrom()`; some `memory...()`, `gameinfo....()`, `comm....()`, `savestate...()` functions.
  - New functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`
  - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses SHA1 for ROM-based systems and MD5 for CD-based systems.
  - `console...()` functions only accepts strings
@@ -40,6 +40,7 @@ Notable differences:
  - `joypad.get()` can only read controller 1
  - `client.getconfig()` only supports a few settings
  - `comm_http...()` functions send non-blocking requests, but there is no way to get the response body. 
+ - `client.screenshot` does not support the path arg
 
 > [!TIP]
 > Example to detect the current emulator: [code](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua#L20)
@@ -49,7 +50,7 @@ Notable differences:
 
 ## Sandbox mode
 
-[Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also available.
+All [Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also available.
 
 Some stdlib functions can be disabled via the compile-time macro `LUA_SCRIPTS_SANDBOXED`, to prevent executing malicious scripts.
 
