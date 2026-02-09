@@ -17,17 +17,19 @@ function foo_bar()
    -- ...
 end
 
+-- Main loop, executed once per frame
+-- without this loop the script will terminate immediately!
 while true do
-   -- main loop, executed once per frame
-   -- without this loop the script will terminate immediately!
    -- ...
-   emu.frameadvance();
+   emu.frameadvance();  -- Required
 end
 ```
 
 # Functions Reference
 
 The API is mostly compatible with Bizhawk. Use [this page as reference](https://tasvideos.org/Bizhawk/LuaFunctions).
+
+[Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also available.
 
 Notable differences:
 
