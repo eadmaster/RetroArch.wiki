@@ -36,7 +36,7 @@ Notable differences:
  - New functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`
  - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses SHA1 for ROM-based systems and MD5 for CD-based systems.
  - `console...()` functions only accepts strings
- - `gui.draw...()` functions do not support the `surfacename` arg
+ - `gui.draw...()` functions do not support the `surfacename` arg. They draw in a separate buffer with an higher resolution than the emulated core.
  - `joypad.get()` can only read controller 1
  - `client.getconfig()` only supports a few settings
  - `comm_http...()` functions send non-blocking requests, but there is no way to get the response body. 
