@@ -58,6 +58,8 @@ However, these domains are not always available in all the cores, so use this ch
 -- check if the VRAM memory domain is available
 if(memory.getmemorydomainsize("VRAM") > 0) then
     print("VRAM domain available")
+    -- safe to read VRAM here
+    print(memory.readbyte(0x0, "VRAM"))
 else
     print("VRAM domain NOT available")
 end
