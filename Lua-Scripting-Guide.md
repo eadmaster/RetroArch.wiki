@@ -51,7 +51,9 @@ Notable differences:
 
 [Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also available.
 
-Some functions can be disabled via a compile-time macro `LUA_SCRIPTS_SANDBOXED`, to prevent executing malicious scripts.
+Some stdlib functions can be disabled via a compile-time macro `LUA_SCRIPTS_SANDBOXED`, to prevent executing malicious scripts.
+
+Sandboxed scripts are restricted to access files in the same folder of the current content.
 
 # Debugging
 
