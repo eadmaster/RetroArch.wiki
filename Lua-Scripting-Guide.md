@@ -57,11 +57,11 @@ However, these domains are not always available in all the cores, so use this ch
 ```lua
 -- check if the VRAM memory domain is available
 if(memory.getmemorydomainsize("VRAM") > 0) then
-    print("VRAM domain available")
+    -- VRAM domain available
     -- safe to read VRAM here
     print(memory.readbyte(0x0, "VRAM"))
 else
-    print("VRAM domain NOT available")
+    print("err: VRAM domain NOT available")
 end
 ```
 
@@ -69,9 +69,7 @@ To check all available memory domains for the current core:
 
 ```lua
 for i, name in ipairs(memory.getmemorydomainlist()) do
-    print(i, name)
-    print("memory.getmemorydomainsize:");
-    print(memory.getmemorydomainsize(name));
+    print(i, name, "  size=" .. memory.getmemorydomainsize(name))
 end
 ```
 
