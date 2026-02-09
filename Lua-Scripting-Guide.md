@@ -27,9 +27,7 @@ end
 
 # Functions Reference
 
-The API is mostly compatible with Bizhawk. Use [this page as reference](https://tasvideos.org/Bizhawk/LuaFunctions).
-
-[Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also available.
+The emulator API is mostly compatible with Bizhawk. Use [this page as reference](https://tasvideos.org/Bizhawk/LuaFunctions).
 
 Notable differences:
 
@@ -37,18 +35,23 @@ Notable differences:
  - missing functions: `console.clear(), console.getluafunctionslist()`, `gameinfo....()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `emu.poweron()`, `emu.loadrom()`, `memory...()`, `comm....()`
  - added functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`
  - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses MD5 for CD-based systems, SHA1 for ROM-based systems.
- - `console....()` functions only accepts strings
- - `gui.draw...()` functions does not support the `surfacename` arg
+ - `console...()` functions only accepts strings
+ - `gui.draw...()` functions do not support the `surfacename` arg
  - `joypad.get()` can only read controller 1
  - `client.getconfig()` only supports a few settings
  - `comm_http...()` functions send non-blocking requests, but there is no way to get the response body. 
-
 
 > [!TIP]
 > Example function to detect the current emulator: [code](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua#L20)
 
 > [!TIP]
 > Check the [source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
+
+## Sandbox mode
+
+[Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also available.
+
+Some functions can be disabled via a compile-time macro `LUA_SCRIPTS_SANDBOXED`, to prevent executing malicious scripts.
 
 # Debugging
 
