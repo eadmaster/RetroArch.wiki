@@ -32,15 +32,14 @@ The emulator API is mostly compatible with Bizhawk. Use [this page as reference]
 Notable differences:
 
  - Missing modules: `bit`, `event`, `forms`, `genesis`, `LuaCanvas`, `memorysavestate`, `movie`, `nds`, `nes`, `snes`, `SQL`, `tastudio`, `userdata`
- - Missing functions: `console.clear(), console.getluafunctionslist()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `emu.poweron()`, `emu.loadrom()`, `emu.yield()`; some `memory...()`, `gameinfo....()`, `comm....()`, `savestate...()` functions.
+ - Missing functions: `console.clear(), console.getluafunctionslist()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `gui.drawPixel()` `emu.poweron()`, `emu.loadrom()`, `emu.yield()`; some `memory...()`, `gameinfo....()`, `comm....()`, `savestate...()` functions.
  - New functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`
  - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses SHA1 for ROM-based systems and MD5 for CD-based systems.
- - `console...()` functions only accepts strings
  - `gui.draw...()` functions do not support the `surfacename` arg. They draw in a separate buffer with an higher resolution than the emulated core.
  - `joypad.get()` can only read controller 1
  - `client.getconfig()` only supports a few settings
  - `comm_http...()` functions send non-blocking requests, but there is no way to get the response body. 
- - `client.screenshot` does not support the path arg
+ - `client.screenshot()` does not support the path arg
 
 > [!TIP]
 > Example to detect the current emulator: [code](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua#L20)
