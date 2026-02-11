@@ -42,10 +42,8 @@ Notable differences:
  - `client.screenshot()` does not support the path arg
 
 > [!TIP]
-> Example to detect the current emulator: [code](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua#L20)
-
-> [!TIP]
 > Check the [module source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
+
 
 ## Memory domains
 
