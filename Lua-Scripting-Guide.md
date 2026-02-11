@@ -1,10 +1,11 @@
 # How to load a script
 
 - **Method 1 (Content-Specific)**: Save the script in the same folder as your ROM with a matching filename. E.g.: `Momotarou Katsugeki (Japan).pce` -> `Momotarou Katsugeki (Japan).lua`. The script will autostart when the content is loaded with any compatible core.
-- **Method 2 (Global)**: Save your script as `$HOME/.config/retroarch/system/autostart.lua`. This script will run automatically with any content and core.
+- **Method 2 (Global)**: Save your script as `$HOME/.config/retroarch/system/global.lua`. This script will run automatically with any content and core.
 
 > [!TIP]
 > You can combine multiple scripts with `dofile()/loadfile()/require()`
+
 
 # General structure
 
@@ -36,7 +37,6 @@ Notable differences:
  - New functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`
  - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses SHA1 for ROM-based systems and MD5 for CD-based systems.
  - `gui.draw...()` functions do not support the `surfacename` arg. They draw in a separate buffer with an higher resolution than the emulated core.
- - `joypad.get()` can only read controller 1
  - `client.getconfig()` only supports a few settings
  - `comm_http...()` functions send non-blocking requests, but there is no way to get the response body. 
  - `client.screenshot()` does not support the path arg
