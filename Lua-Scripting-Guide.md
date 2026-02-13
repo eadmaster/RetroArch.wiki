@@ -60,6 +60,8 @@ else
     print("err: VRAM domain NOT available")
 end
 
+-- this will fall back to default domain if VRAM is not available
+print(memory.readbyte(0x0, "VRAM"))
 ```
 
 To list all available domains for the current core:
