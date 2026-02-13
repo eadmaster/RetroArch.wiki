@@ -52,8 +52,6 @@ Unlike Bizhawk, all cores share the same memory domain names: `"Battery RAM", "R
 However availability varies by core. Use this check to prevent errors:
 
 ```lua
-print(memory.readbyte(0x0, "VRAM"))  -- will fall back to default domain if VRAM is not available
-
 -- check if the VRAM memory domain is available
 if(memory.usememorydomain("VRAM")) then
     -- safe to access VRAM here
@@ -61,6 +59,7 @@ if(memory.usememorydomain("VRAM")) then
 else
     print("err: VRAM domain NOT available")
 end
+
 ```
 
 To list all available domains for the current core:
