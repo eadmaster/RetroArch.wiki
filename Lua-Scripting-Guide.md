@@ -49,17 +49,19 @@ Notable differences:
 
 Unlike Bizhawk, all cores share the same memory domain names: `"Battery RAM", "RTC", "RAM", "VRAM", "ROM"`.
 
-However availability varies by core. Use this check to prevent runtime errors:
+However availability varies by core. Use this check to prevent errors:
 
 ```lua
 -- check if the VRAM memory domain is available
-if(memory.getmemorydomainsize("VRAM") > 0) then
+if(memory.usememorydomain("VRAM")) then
     -- VRAM domain available
     -- safe to read VRAM here
     print(memory.readbyte(0x0, "VRAM"))
 else
     print("err: VRAM domain NOT available")
 end
+
+memory.readbyte(0x0, "VRAM")  -- will fall back to default domain if VRAM is not available
 ```
 
 To list all available domains for the current core:
