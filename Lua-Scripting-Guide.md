@@ -56,8 +56,7 @@ print(memory.readbyte(0x0, "VRAM"))  -- will fall back to default domain if VRAM
 
 -- check if the VRAM memory domain is available
 if(memory.usememorydomain("VRAM")) then
-    -- VRAM domain available
-    -- safe to read VRAM here
+    -- safe to access VRAM here
     print(memory.readbyte(0x0, "VRAM"))
 else
     print("err: VRAM domain NOT available")
