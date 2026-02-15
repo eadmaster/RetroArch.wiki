@@ -38,7 +38,7 @@ Notable differences:
  - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses SHA1 for ROM-based systems and MD5 for CD-based systems.
  - `gui.draw...()` functions do not support the `surfacename` arg. They draw in a separate buffer with an higher resolution than the emulated core.
  - `client.getconfig()` only supports a few settings
- - `comm_http...()` functions send non-blocking requests, but there is no way to get the response body. 
+ - `comm_http...()` functions send non-blocking requests, and there is no way to get the response body. 
  - `client.screenshot()` does not support the path arg
 
 > [!TIP]
@@ -67,6 +67,9 @@ print(memory.readbyte(0x0, "VRAM"))
 To list all available domains for the current core:
 
 ```lua
+console.write(memory.getmemorydomainlist())
+
+-- iterative way
 for i, name in ipairs(memory.getmemorydomainlist()) do
     print(i, name, "  size=" .. memory.getmemorydomainsize(name))
 end
