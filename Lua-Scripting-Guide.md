@@ -34,7 +34,7 @@ Notable differences:
 
  - Missing modules: `bit`, `event`, `forms`, `genesis`, `LuaCanvas`, `memorysavestate`, `movie`, `nds`, `nes`, `snes`, `SQL`, `tastudio`, `userdata`
  - Missing functions: `console.clear(), console.getluafunctionslist()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `gui.drawPixel()` `emu.poweron()`, `emu.loadrom()`, `emu.yield()`; some `memory...()`, `gameinfo....()`, `comm....()`, `savestate...()` functions.
- - New functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`
+ - New functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`, `drawStringO()`, `pixelTextO()`. `drawRectangleO()`
  - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses SHA1 for ROM-based systems and MD5 for CD-based systems.
  - `gui.draw...()` functions do not support the `surfacename` arg. They draw in a separate buffer with an higher resolution than the emulated core.
  - `client.getconfig()` only supports a few settings
