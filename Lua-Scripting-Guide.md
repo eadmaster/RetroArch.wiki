@@ -69,7 +69,7 @@ To list all available domains for the current core:
 ```lua
 console.write(memory.getmemorydomainlist())
 
--- iterative way
+-- alt. iterative way
 for i, name in ipairs(memory.getmemorydomainlist()) do
     print(i, name, "  size=" .. memory.getmemorydomainsize(name))
 end
@@ -81,7 +81,7 @@ The full [Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also 
 
 Some stdlib functions can be disabled via the compile-time macro `LUA_SCRIPTS_SANDBOXED`, to prevent the execution of malicious scripts.
 
-Sandboxed scripts are restricted to access files in the same folder of the current content.
+Sandboxed scripts are restricted to read-only access files in the same folder of the current content.
 
 # Debugging
 
