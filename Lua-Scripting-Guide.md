@@ -33,8 +33,8 @@ The emulator API is mostly compatible with Bizhawk. Use [this page as reference]
 Notable differences:
 
  - Missing modules: `bit`, `event`, `forms`, `genesis`, `LuaCanvas`, `memorysavestate`, `movie`, `nds`, `nes`, `snes`, `SQL`, `tastudio`, `userdata`
- - Missing functions: `console.clear(), console.getluafunctionslist()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `gui.drawPixel()` `emu.poweron()`, `emu.loadrom()`, `emu.yield()`; some `memory...()`, `gameinfo....()`, `comm....()`, `savestate...()` functions.
- - New functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`, `drawStringO()`, `pixelTextO()`. `drawRectangleO()`
+ - Missing functions: `console.clear(), console.getluafunctionslist()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `gui.drawPixel()` `emu.poweron()`, `emu.loadrom()`, `emu.yield()`; some functions inside the modules `memory`, `gameinfo`, `comm`, `savestate`.
+ - New functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`, `gui.drawStringO()`, `gui.pixelTextO()`. `gui.drawRectangleO()`
  - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses SHA1 for ROM-based systems and MD5 for CD-based systems.
  - `gui.draw...()` functions do not support the `surfacename` arg. They draw in a separate buffer with an higher resolution than the emulated core.
  - `client.getconfig()` only supports a few settings
@@ -79,7 +79,7 @@ end
 
 The full [Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also available.
 
-Some stdlib functions can be disabled via the compile-time macro `LUA_SCRIPTS_SANDBOXED`, to prevent the execution of malicious scripts.
+Some stdlib functions can be disabled via the compile-time flag `LUA_SCRIPTS_SANDBOXED`, to prevent the execution of malicious scripts.
 
 Sandboxed scripts are restricted to read-only access files in the same folder of the current content.
 
@@ -94,5 +94,5 @@ Since the API is mostly compatible, you can also load your scripts in BizHawk an
 
  - Generic test script covering most available features: [example.lua](https://github.com/eadmaster/RetroArch/releases/download/lua-test-builds/example.lua)
  - [RetroGuides](https://github.com/eadmaster/RetroGuides/blob/main/RetroGuides.lua), read and render text from local txt files
- - [RetroSubs](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua), render subtitles based on memory context
+ - [RetroSubs](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua), render in-game subtitles based on memory context
  - [RetroHiscores](https://github.com/eadmaster/RetroHiscores/blob/master/RetroHiscores.lua), a port of the [MAME hiscore plugin](https://github.com/borgar/mame-hiscores).
