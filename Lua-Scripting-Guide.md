@@ -28,7 +28,7 @@ end
 
 # Functions Reference
 
-The emulator API is mostly compatible with Bizhawk. Use [this page as reference](https://tasvideos.org/Bizhawk/LuaFunctions).
+The API is mostly compatible with Bizhawk. Use [this page as reference](https://tasvideos.org/Bizhawk/LuaFunctions).
 
 Notable differences:
 
@@ -42,7 +42,7 @@ Notable differences:
  - `client.screenshot()` does not support the path arg
 
 > [!TIP]
-> Check the [module source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
+> Check the [source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
 
 
 ## Memory domains
