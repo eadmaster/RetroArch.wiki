@@ -36,7 +36,7 @@ Coverage:
 |------------|-----------------|---------------------------------------------------------------------|
 | 🔵 Mostly | `bizstring`       | Few missing functions (Standard Lua string functions available as alternative)                             |
 | 🔵 Mostly | `console`         | Missing `console.clear(), console.getluafunctionslist()`                  |
-| 🟡 Partial | `emu`             | Few missing functions.                     |
+| 🟡 Partial | `emu`             |                    |
 | 🟡 Partial | `gameinfo`        | Missing db queries.                  |
 | 🟢 Full    | `input`           |                                                  |
 | 🔵 Mostly    | `memory`          | Missing `memory.read_bytes_as_dict`, `memory.readfloat`, `memory.writefloat`               |
