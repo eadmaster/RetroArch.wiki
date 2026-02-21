@@ -39,9 +39,9 @@ Coverage:
 | 🟡 Partial | `emu`             |                    |
 | 🟡 Partial | `gameinfo`        | Missing db queries.                  |
 | 🟢 Full    | `input`           |                                                  |
-| 🔵 Mostly  | `memory`          | Missing `memory.read_bytes_as_dict`, `memory.readfloat`, `memory.writefloat`    |
+| 🔵 Mostly  | `memory`          | Missing only `memory.read_bytes_as_dict`, `memory.writefloat`    |
 | 🔵 Mostly  | `mainmemory`      | Alias to `memory`                              |
-| 🔵 Mostly  | `client`          | Few missing functions.        |
+| 🟡 Partial  | `client`         |         |
 | 🟡 Partial | `comm`            | HTTP functions are non-blocking; no response body access.           |
 | 🟡 Partial | `gui`             | No `surfacename` support; some drawing functions missing.             |
 | 🟡 Partial | `joypad`          |                                                     |
