@@ -39,7 +39,7 @@ Coverage:
 | 🟡 Partial | `emu`             |                    |
 | 🟡 Partial | `gameinfo`        | Missing all database functions.                  |
 | 🟢 Full    | `input`           |                                                  |
-| 🔵 Mostly  | `memory`          | Missing only `memory.read_bytes_as_dict`, `memory.writefloat`    |
+| 🔵 Mostly  | `memory`          | Missing only `memory.read_bytes_as_dict`      |
 | 🔵 Mostly  | `mainmemory`      | Alias to `memory`                              |
 | 🟡 Partial | `client`         |         |
 | 🟡 Partial | `comm`            | HTTP functions are non-blocking; no response body access.           |
