@@ -63,12 +63,12 @@ Coverage:
 
 Notable differences:
 
- - **New functions not in Bizhawk**: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`, `gui.drawStringO()`, `gui.pixelTextO()`. `gui.drawRectangleO()`
  - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses SHA1 for ROM-based systems and MD5 for CD-based systems.
  - **GUI Rendering**: `gui.draw...()` functions do not support the `surfacename` arg. They draw in a separate buffer with an higher resolution than the emulated core.
  - `client.getconfig()` only supports a few settings
  - `comm_http...()` functions send non-blocking requests, and there is no way to get the response body. 
  - `client.screenshot()` does not support the path arg
+ - **New functions not in Bizhawk**: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`, `gui.drawStringO()`, `gui.pixelTextO()`. `gui.drawRectangleO()`
 
 > [!TIP]
 > Check the [source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
