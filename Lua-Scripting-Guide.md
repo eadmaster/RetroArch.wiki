@@ -36,10 +36,10 @@ Coverage:
 |------------|-----------------|---------------------------------------------------------------------|
 | 🔵 Mostly | `bizstring`       | Few missing functions (Standard Lua string functions available as alternative)                             |
 | 🔵 Mostly | `console`         | Missing `console.clear(), console.getluafunctionslist()`                  |
-| 🔵 Mostly | `emu`             | Few missing functions.                     |
+| 🟡 Partial | `emu`             | Few missing functions.                     |
 | 🟡 Partial | `gameinfo`        | Missing db queries.                  |
 | 🟢 Full    | `input`           |                                                  |
-| 🔵 Mostly    | `memory`          | Few missing functions.                               |
+| 🔵 Mostly    | `memory`          | Missing `memory.read_bytes_as_dict`, `memory.readfloat`, `memory.writefloat`               |
 | 🔵 Mostly   | `mainmemory`      |                                 |
 | 🔵 Mostly | `client`          | Few missing functions.        |
 | 🟡 Partial | `comm`            | HTTP functions are non-blocking; no response body access.           |
