@@ -35,7 +35,7 @@ Coverage:
 | Status     | Module          | Coverage Notes                                                      |
 |------------|-----------------|---------------------------------------------------------------------|
 | 🔵 Mostly | `bizstring`       | Few missing functions (Standard Lua string functions available as alternative)                             |
-| 🔵 Mostly | `console`         | Few missing functions.                    |
+| 🔵 Mostly | `console`         | Missing `console.clear(), console.getluafunctionslist()`                  |
 | 🔵 Mostly | `emu`             | Few missing functions.                     |
 | 🟡 Partial | `gameinfo`        | Missing db queries.                  |
 | 🟢 Full    | `input`           |                                                  |
@@ -69,7 +69,6 @@ Notable differences:
  - `client.getconfig()` only supports a few settings
  - `comm_http...()` functions send non-blocking requests, and there is no way to get the response body. 
  - `client.screenshot()` does not support the path arg
- - **Missing functions**: `console.clear(), console.getluafunctionslist()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `gui.drawPixel()` `emu.poweron()`, `emu.loadrom()`, `emu.yield()`; some functions inside the modules `memory`, `gameinfo`, `comm`, `savestate`.
 
 > [!TIP]
 > Check the [source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
