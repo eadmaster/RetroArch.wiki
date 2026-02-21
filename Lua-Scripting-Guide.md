@@ -34,16 +34,16 @@ Coverage:
 
 | Status     | Module          | Coverage Notes                                                      |
 |------------|-----------------|---------------------------------------------------------------------|
-| 🔵 Mostly | `bizstring`       | Few functions missing (Standard Lua string functions available as alternative)                             |
-| 🔵 Mostly | `console`         | Few functions missing.                    |
-| 🔵 Mostly | `emu`             | Few functions missing.                     |
+| 🔵 Mostly | `bizstring`       | Few missing functions (Standard Lua string functions available as alternative)                             |
+| 🔵 Mostly | `console`         | Few missing functions.                    |
+| 🔵 Mostly | `emu`             | Few missing functions.                     |
 | 🟡 Partial | `gameinfo`        | Missing db queries.                  |
 | 🟢 Full    | `input`           | Standard input polling.                                             |
-| 🔵 Mostly    | `memory`          | Few functions missing.                               |
+| 🔵 Mostly    | `memory`          | Few missing functions.                               |
 | 🔵 Mostly   | `mainmemory`      | Direct access to the emulated system RAM.                           |
-| 🔵 Mostly | `client`          | Few functions missing.        |
+| 🔵 Mostly | `client`          | Few missing functions.        |
 | 🟡 Partial | `comm`            | HTTP functions are non-blocking; no response body access.           |
-| 🟡 Partial | `gui`             | No surfacename support; some drawing functions missing.             |
+| 🟡 Partial | `gui`             | No `surfacename` support; some drawing functions missing.             |
 | 🔵 Mostly | `joypad`          |                                                     |
 | 🟢 Full    | `savestate`       |                                              |
 | 🔴 None    | `bit`             | Not implemented (Standard Lua 5.3 bitwise operators available).     |
@@ -63,13 +63,13 @@ Coverage:
 
 Notable differences:
 
- - Missing functions: `console.clear(), console.getluafunctionslist()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `gui.drawPixel()` `emu.poweron()`, `emu.loadrom()`, `emu.yield()`; some functions inside the modules `memory`, `gameinfo`, `comm`, `savestate`.
- - New functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`, `gui.drawStringO()`, `gui.pixelTextO()`. `gui.drawRectangleO()`
+ - **New functions not in Bizhawk**: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`, `gui.drawStringO()`, `gui.pixelTextO()`. `gui.drawRectangleO()`
  - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses SHA1 for ROM-based systems and MD5 for CD-based systems.
- - `gui.draw...()` functions do not support the `surfacename` arg. They draw in a separate buffer with an higher resolution than the emulated core.
+ - **GUI Rendering**: `gui.draw...()` functions do not support the `surfacename` arg. They draw in a separate buffer with an higher resolution than the emulated core.
  - `client.getconfig()` only supports a few settings
  - `comm_http...()` functions send non-blocking requests, and there is no way to get the response body. 
  - `client.screenshot()` does not support the path arg
+ - **Missing functions**: `console.clear(), console.getluafunctionslist()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `gui.drawPixel()` `emu.poweron()`, `emu.loadrom()`, `emu.yield()`; some functions inside the modules `memory`, `gameinfo`, `comm`, `savestate`.
 
 > [!TIP]
 > Check the [source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
