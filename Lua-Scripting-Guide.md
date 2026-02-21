@@ -34,17 +34,17 @@ Coverage:
 
 | Status     | Module          | Coverage Notes                                                      |
 |------------|-----------------|---------------------------------------------------------------------|
-| 🔵 Mostly | `bizstring`       | Few missing functions (Standard Lua string functions available as alternative)                             |
+| 🔵 Mostly | `bizstring`       | Few missing functions (Standard Lua string functions available as alternative)        |
 | 🔵 Mostly | `console`         | Missing `console.clear(), console.getluafunctionslist()`                  |
 | 🟡 Partial | `emu`             |                    |
 | 🟡 Partial | `gameinfo`        | Missing db queries.                  |
 | 🟢 Full    | `input`           |                                                  |
-| 🔵 Mostly    | `memory`          | Missing `memory.read_bytes_as_dict`, `memory.readfloat`, `memory.writefloat`               |
-| 🔵 Mostly   | `mainmemory`      |                                 |
-| 🔵 Mostly | `client`          | Few missing functions.        |
+| 🔵 Mostly  | `memory`          | Missing `memory.read_bytes_as_dict`, `memory.readfloat`, `memory.writefloat`    |
+| 🔵 Mostly  | `mainmemory`      | Alias to `memory`                              |
+| 🔵 Mostly  | `client`          | Few missing functions.        |
 | 🟡 Partial | `comm`            | HTTP functions are non-blocking; no response body access.           |
 | 🟡 Partial | `gui`             | No `surfacename` support; some drawing functions missing.             |
-| 🔵 Mostly | `joypad`          |                                                     |
+| 🟡 Partial | `joypad`          |                                                     |
 | 🟢 Full    | `savestate`       |                                              |
 | 🔴 None    | `bit`             | Not implemented (Standard Lua 5.3 bitwise operators available).     |
 | 🔴 None    | `event`           |                                           |
