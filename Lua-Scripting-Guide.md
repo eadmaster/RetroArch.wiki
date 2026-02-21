@@ -30,9 +30,39 @@ end
 
 The API is mostly compatible with Bizhawk. Use [this page as reference](https://tasvideos.org/Bizhawk/LuaFunctions).
 
+Coverage:
+
+| Status     | Module          | Coverage Notes                                                      |
+|------------|-----------------|---------------------------------------------------------------------|
+| 🔵 Mostly | `bizstring`       | Few functions missing (Standard Lua string functions available as alternative)                             |
+| 🔵 Mostly | `console`         | Few functions missing.                    |
+| 🔵 Mostly | `emu`             | Few functions missing.                     |
+| 🟡 Partial | `gameinfo`        | Missing db queries.                  |
+| 🟢 Full    | `input`           | Standard input polling.                                             |
+| 🔵 Mostly    | `memory`          | Few functions missing.                               |
+| 🔵 Mostly   | `mainmemory`      | Direct access to the emulated system RAM.                           |
+| 🔵 Mostly | `client`          | Few functions missing.        |
+| 🟡 Partial | `comm`            | HTTP functions are non-blocking; no response body access.           |
+| 🟡 Partial | `gui`             | No surfacename support; some drawing functions missing.             |
+| 🔵 Mostly | `joypad`          |                                                     |
+| 🟢 Full    | `savestate`       |                                              |
+| 🔴 None    | `bit`             | Not implemented (Standard Lua 5.3 bitwise operators available).     |
+| 🔴 None    | `event`           |                                           |
+| 🔴 None    | `forms`           |                                                     |
+| 🔴 None    | `genesis`         |                                                       |
+| 🔴 None    | `LuaCanvas`       |                                                          |
+| 🔴 None    | `memorysavestate` |                                                           |
+| 🔴 None    | `movie`           |                                                                  |
+| 🔴 None    | `nds`             |                                                                 |
+| 🔴 None    | `nes`             |                                                                 |
+| 🔴 None    | `snes`            |                                                              |
+| 🔴 None    | `SQL`             |                                                                     |
+| 🔴 None    | `tastudio`        |                                                                     |
+| 🔴 None    | `userdata`        |                                                                   |
+
+
 Notable differences:
 
- - Missing modules: `bit`, `event`, `forms`, `genesis`, `LuaCanvas`, `memorysavestate`, `movie`, `nds`, `nes`, `snes`, `SQL`, `tastudio`, `userdata`
  - Missing functions: `console.clear(), console.getluafunctionslist()`, `gui.drawLine()`, `gui.drawImage()`, `gui.drawBox()`, `gui.drawPixel()` `emu.poweron()`, `emu.loadrom()`, `emu.yield()`; some functions inside the modules `memory`, `gameinfo`, `comm`, `savestate`.
  - New functions not in Bizhawk: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`, `gui.drawStringO()`, `gui.pixelTextO()`. `gui.drawRectangleO()`
  - `gameinfo.getromhash()` returns the content CRC32, while Bizhawk uses SHA1 for ROM-based systems and MD5 for CD-based systems.
