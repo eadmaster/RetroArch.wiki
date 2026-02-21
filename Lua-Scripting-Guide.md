@@ -35,7 +35,7 @@ Coverage:
 | Status     | Module          | Coverage Notes                                                      |
 |------------|-----------------|---------------------------------------------------------------------|
 | 🔵 Mostly | `bizstring`       | Few missing functions (Standard Lua string functions available as alternative)        |
-| 🔵 Mostly | `console`         | Missing `console.clear(), console.getluafunctionslist()`                  |
+| 🔵 Mostly | `console`         | Missing only `console.clear(), console.getluafunctionslist()`                  |
 | 🟡 Partial | `emu`             |                    |
 | 🟡 Partial | `gameinfo`        | Missing db queries.                  |
 | 🟢 Full    | `input`           |                                                  |
