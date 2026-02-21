@@ -38,9 +38,9 @@ Coverage:
 | 🔵 Mostly | `console`         | Few missing functions.                    |
 | 🔵 Mostly | `emu`             | Few missing functions.                     |
 | 🟡 Partial | `gameinfo`        | Missing db queries.                  |
-| 🟢 Full    | `input`           | Standard input polling.                                             |
+| 🟢 Full    | `input`           |                                                  |
 | 🔵 Mostly    | `memory`          | Few missing functions.                               |
-| 🔵 Mostly   | `mainmemory`      | Direct access to the emulated system RAM.                           |
+| 🔵 Mostly   | `mainmemory`      |                                 |
 | 🔵 Mostly | `client`          | Few missing functions.        |
 | 🟡 Partial | `comm`            | HTTP functions are non-blocking; no response body access.           |
 | 🟡 Partial | `gui`             | No `surfacename` support; some drawing functions missing.             |
