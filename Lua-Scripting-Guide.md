@@ -43,7 +43,7 @@ Coverage:
 | 🔵 Mostly  | `mainmemory`      | Alias to `memory`                              |
 | 🟡 Partial | `client`         |         |
 | 🟡 Partial | `comm`            | HTTP functions are non-blocking; no response body access.           |
-| 🟡 Partial | `gui`             | No `surfacename` support; some drawing functions missing.             |
+| 🟡 Partial | `gui`             | Implemented only drawing functions for text and rectangles. No `surfacename` support.  |
 | 🟡 Partial | `joypad`          | Implemented only `joypad.get()`                                       |
 | 🟢 Full    | `savestate`       |                                              |
 | 🔴 None    | `bit`             | Not implemented (Standard Lua 5.3 bitwise operators available).     |
