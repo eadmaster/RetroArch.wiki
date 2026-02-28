@@ -46,7 +46,7 @@ Coverage:
 
 | Status     | Module          | Coverage Notes                                                      |
 |------------|-----------------|---------------------------------------------------------------------|
-| 🔵 Mostly  | `bizstring`       | Few missing functions (Standard Lua string functions available as alternative). `bizstring.encode/decode` require [libiconv](https://www.gnu.org/software/libiconv/), which could be missing in some platforms.        |
+| 🔵 Mostly  | `bizstring`       | Few missing functions (Standard Lua string functions available as alternative). `bizstring.encode/decode` requires [libiconv](https://www.gnu.org/software/libiconv/), which could be missing on some platforms.        |
 | 🔵 Mostly  | `console`         | Missing only `console.clear(), console.getluafunctionslist()`                  |
 | 🟡 Partial | `emu`             |                    |
 | 🟡 Partial | `gameinfo`        | Missing all database functions.                  |
@@ -94,7 +94,7 @@ Notable differences:
 
 Unlike Bizhawk, all cores share the same memory domain names: `"Battery RAM", "RTC", "RAM", "VRAM", "ROM"`.
 
-However availability varies by core. Use this check to prevent errors:
+However, availability varies by core. Use this check to prevent errors:
 
 ```lua
 -- check if the VRAM memory domain is available
