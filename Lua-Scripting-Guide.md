@@ -15,7 +15,7 @@ The script keeps running and it is terminated with the associated content:
 | Running    | Running        |
 | Paused     | Paused        |
 | Frontend menu opened | Running, but not drawing shapes |
-| Reset     | Not restarted |
+| Reset     | Running, not restarted |
 | Closed    | Terminated    |
 
 
