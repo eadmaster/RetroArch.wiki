@@ -81,10 +81,10 @@ Notable differences:
  - `comm_http...()` functions send non-blocking requests, and there is no way to get the response body. 
  - `client.screenshot()` does not support the path arg
  - **New functions not in Bizhawk**: 
-   - `gameinfo.getrompath()`
-   - `rom.readbyte()`
-   - `emu.getscreenpixel()`
-   - `gui.drawStringO()`, `gui.pixelTextO()`. `gui.drawRectangleO()`
+   - `gameinfo.getrompath()` = returns the full path of the currently loaded rom (can be a relative path)
+   - `rom.readbyte(int address)` = Get an unsigned byte from the actual ROM file at the given address.  
+   - `emu.getscreenpixel(int x, int y, bool getemuscreen)` = Returns the separate RGB components of the given screen pixel, and the palette.
+   - `gui.drawStringO(...)`, `gui.pixelTextO(...)`. `gui.drawRectangleO(...)` = draws outside the emulator screen space
 
 > [!TIP]
 > Check the [source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
