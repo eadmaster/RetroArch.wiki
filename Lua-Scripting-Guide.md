@@ -6,6 +6,18 @@
 > [!TIP]
 > You can combine multiple scripts with `dofile()/loadfile()/require()`
 
+# Lifecycle
+
+The script keeps running and it is terminated with the associated content:
+
+| Content status | Script status |
+|------------|-----------------|
+| Running    | Running        |
+| Paused     | Paused        |
+| Frontend menu opened | Running, but not drawing shapes |
+| Reset     | Not restarted |
+| Closed    | Terminated    |
+
 
 # General structure
 
@@ -68,7 +80,11 @@ Notable differences:
  - `client.getconfig()` returns a table with [different setting names](https://github.com/libretro/RetroArch/blob/master/configuration.h)
  - `comm_http...()` functions send non-blocking requests, and there is no way to get the response body. 
  - `client.screenshot()` does not support the path arg
- - **New functions not in Bizhawk**: `gameinfo.getrompath()`,  `rom.readbyte()`, `emu.getscreenpixel()`, `gui.drawStringO()`, `gui.pixelTextO()`. `gui.drawRectangleO()`
+ - **New functions not in Bizhawk**: 
+   - `gameinfo.getrompath()`
+   - `rom.readbyte()`
+   - `emu.getscreenpixel()`
+   - `gui.drawStringO()`, `gui.pixelTextO()`. `gui.drawRectangleO()`
 
 > [!TIP]
 > Check the [source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
