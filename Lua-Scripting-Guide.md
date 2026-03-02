@@ -85,7 +85,7 @@ Notable differences:
    - `rom.readbyte(int address)` = Get an unsigned byte from the actual ROM file at the given address.  
    - `emu.getscreenpixel(int x, int y, bool getemuscreen)` = Returns the separate RGB components of the given screen pixel, and the palette.
    - `gui.drawStringO(...)`, `gui.pixelTextO(...)`. `gui.drawRectangleO(...)` = draws outside the emulator screen space
-   - `memory.dump(filename, [string domain = nil], [ long start_address = 0 ], [long stop_address = end])
+   - `memory.dump(filename, [string domain = nil], [ long start_address = 0 ], [long stop_address = memsize])`
  = Dump a memory region into a file
 
 > [!TIP]
