@@ -51,9 +51,9 @@ Coverage:
 | 🟡 Partial | `emu`             |                    |
 | 🟡 Partial | `gameinfo`        | Missing all database functions.                  |
 | 🟢 Full    | `input`           |                                                  |
-| 🔵 Mostly  | `memory`          | Missing only `memory.read_bytes_as_dict`      |
-| 🔵 Mostly  | `mainmemory`      | Alias to `memory`                              |
-| 🟡 Partial | `client`         |         |
+| 🟢 Full    | `memory`          |                                                  |
+| 🟢 Full    | `mainmemory`      | Alias to `memory`                              |
+| 🟡 Partial | `client`          |                                  |
 | 🟡 Partial | `comm`            | HTTP functions are non-blocking; no response body access.           |
 | 🟡 Partial | `gui`             | Implemented only drawing functions for text and rectangles. No `surfacename` support.  |
 | 🟡 Partial | `joypad`          | Implemented only `joypad.get()`                                       |
@@ -85,6 +85,8 @@ Notable differences:
    - `rom.readbyte(int address)` = Get an unsigned byte from the actual ROM file at the given address.  
    - `emu.getscreenpixel(int x, int y, bool getemuscreen)` = Returns the separate RGB components of the given screen pixel, and the palette.
    - `gui.drawStringO(...)`, `gui.pixelTextO(...)`. `gui.drawRectangleO(...)` = draws outside the emulator screen space
+   - `memory.dump(filename, [string domain = nil], [ long start_address = 0 ], [long stop_address = end])
+ = Dump a memory region into a file
 
 > [!TIP]
 > Check the [source code](https://github.com/eadmaster/RetroArch/blob/lua_scripting/lua_manager.c) as additional reference of missing functions/features.
