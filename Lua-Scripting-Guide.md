@@ -48,12 +48,12 @@ Coverage:
 |------------|-----------------|---------------------------------------------------------------------|
 | 🔵 Mostly  | `bizstring`       | Few missing functions (Standard Lua string functions available as alternative). `bizstring.encode/decode` requires [libiconv](https://www.gnu.org/software/libiconv/), which could be missing on some platforms.        |
 | 🔵 Mostly  | `console`         | Missing only `console.clear(), console.getluafunctionslist()`                  |
-| 🟡 Partial | `emu`             |                    |
+| 🟡 Partial | `emu`             | Implemented only `frameadvance(), framecount(), getsystemid()`                   |
 | 🟡 Partial | `gameinfo`        | Missing all database functions.                  |
 | 🟢 Full    | `input`           |                                                  |
 | 🟢 Full    | `memory`          |                                                  |
 | 🟢 Full    | `mainmemory`      | Alias to `memory`                              |
-| 🟡 Partial | `client`          |                                  |
+| 🟡 Partial | `client`          | Implemented `ispaused(), isturbo(), screenheight(), screenwidth(), bufferheight(),bufferwidth(), getversion(), pause(), unpause(), togglepause(), exit(), reboot_core(), closerom(), screenshot(), sleep(), getconfig(), transformPoint(), get_lua_engine()`   |
 | 🟡 Partial | `comm`            | HTTP functions are non-blocking; no response body access.           |
 | 🟡 Partial | `gui`             | Implemented only drawing functions for text and rectangles. No `surfacename` support.  |
 | 🟡 Partial | `joypad`          | Implemented only `joypad.get()`                                       |
