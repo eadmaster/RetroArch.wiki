@@ -54,8 +54,8 @@ Coverage:
 | 🟢 Full    | `memory`          |                                                  |
 | 🟢 Full    | `mainmemory`      | Alias to `memory`                              |
 | 🟡 Partial | `client`          | Implemented `ispaused(), isturbo(), screenheight(), screenwidth(), bufferheight(),bufferwidth(), getversion(), pause(), unpause(), togglepause(), exit(), reboot_core(), closerom(), screenshot(), sleep(), getconfig(), transformPoint(), get_lua_engine()`   |
-| 🟡 Partial | `comm`            | HTTP functions are non-blocking; no response body access.           |
-| 🟡 Partial | `gui`             | Implemented only drawing functions for text and rectangles. No `surfacename` support.  |
+| 🟡 Partial | `comm`            | Implemented only `httpget(), httppost(), httpput()`.  HTTP functions are non-blocking; no response body access.           |
+| 🟡 Partial | `gui`             | Implemented only `addmessage(), drawString(), drawPixelText(), drawRectangle(), drawBox(), clearGraphics()`  |
 | 🟡 Partial | `joypad`          | Implemented only `joypad.get()`                                       |
 | 🟢 Full    | `savestate`       |                                              |
 | 🔴 None    | `bit`             | Not implemented (Standard Lua 5.3 bitwise operators available).     |
