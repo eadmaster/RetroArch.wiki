@@ -49,7 +49,7 @@ Coverage:
 | 🟡 Partial  | `bizstring`      | Implemented `contains(), endswith(), startswith(), tolower(), toupper(), trim(), encode(), decode()`. The last two requires [libiconv](https://www.gnu.org/software/libiconv/), which could be missing on some platforms.    |
 | 🟡 Partial  | `console`        | Missing only `clear(), getluafunctionslist()`                  |
 | 🟡 Partial | `emu`             | Implemented only `frameadvance(), framecount(), getsystemid()`                   |
-| 🟡 Partial | `gameinfo`        | Missing all database functions.                  |
+| 🟡 Partial | `gameinfo`        | Implemented only `getromhash()` and `getromname()`. Missing all database functions.                  |
 | 🟢 Full    | `input`           |                                                  |
 | 🟢 Full    | `memory`          |                                                  |
 | 🟢 Full    | `mainmemory`      | Alias to `memory`                              |
