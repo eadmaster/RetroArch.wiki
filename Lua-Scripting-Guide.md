@@ -127,7 +127,7 @@ end
 
 The full [Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also available.
 
-Some stdlib functions can be disabled via the compile-time flag `LUA_SCRIPTS_SANDBOXED`, to prevent the execution of malicious scripts.
+Some stdlib functions can be disabled via the user setting `lua_scripts_sandboxed`, to prevent the execution of malicious scripts.
 
 Sandboxed scripts are restricted to read-only access files in the same folder of the current content.
 
