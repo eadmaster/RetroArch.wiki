@@ -46,8 +46,8 @@ Coverage:
 
 | Status     | Module          | Coverage Notes                                                      |
 |------------|-----------------|---------------------------------------------------------------------|
-| 🔵 Mostly  | `bizstring`       | Few missing functions (Standard Lua string functions available as alternative). `bizstring.encode/decode` requires [libiconv](https://www.gnu.org/software/libiconv/), which could be missing on some platforms.        |
-| 🔵 Mostly  | `console`         | Missing only `console.clear(), console.getluafunctionslist()`                  |
+| 🔵 Mostly  | `bizstring`       | Few missing functions (Standard Lua string functions available as alternative). `encode/decode()` requires [libiconv](https://www.gnu.org/software/libiconv/), which could be missing on some platforms.        |
+| 🔵 Mostly  | `console`         | Missing only `clear(), getluafunctionslist()`                  |
 | 🟡 Partial | `emu`             | Implemented only `frameadvance(), framecount(), getsystemid()`                   |
 | 🟡 Partial | `gameinfo`        | Missing all database functions.                  |
 | 🟢 Full    | `input`           |                                                  |
