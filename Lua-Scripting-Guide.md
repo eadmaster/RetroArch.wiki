@@ -46,8 +46,8 @@ Coverage:
 
 | Status     | Module          | Coverage Notes                                                      |
 |------------|-----------------|---------------------------------------------------------------------|
-| 🔵 Mostly  | `bizstring`       | Few missing functions (Standard Lua string functions available as alternative). `encode/decode()` requires [libiconv](https://www.gnu.org/software/libiconv/), which could be missing on some platforms.        |
-| 🔵 Mostly  | `console`         | Missing only `clear(), getluafunctionslist()`                  |
+| 🟡 Partial  | `bizstring`      | Implemented `contains(), endswith(), startswith(), tolower(), toupper(), trim(), encode(), decode()`. The last two requires [libiconv](https://www.gnu.org/software/libiconv/), which could be missing on some platforms.    |
+| 🟡 Partial  | `console`        | Missing only `clear(), getluafunctionslist()`                  |
 | 🟡 Partial | `emu`             | Implemented only `frameadvance(), framecount(), getsystemid()`                   |
 | 🟡 Partial | `gameinfo`        | Missing all database functions.                  |
 | 🟢 Full    | `input`           |                                                  |
@@ -127,9 +127,12 @@ end
 
 The full [Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also available.
 
-Some stdlib functions can be disabled via the user setting `lua_scripts_sandboxed`, to prevent the execution of malicious scripts.
+Some stdlib functions can be disabled via the user setting `lua_scripts_sandboxed`, to prevent the execution of malicious scripts:
 
-Sandboxed scripts are restricted to read-only access files in the same folder of the current content.
+ - `os.execute()`
+ - `os.remove()`
+ - `os.rename()`
+ - `io.open()` is restricted to read-only access files in the same folder of the current content.
 
 # Debugging
 
