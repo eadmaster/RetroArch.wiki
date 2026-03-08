@@ -50,8 +50,8 @@ Coverage:
 | 🟡 Partial  | `console`        | Missing only `clear(), getluafunctionslist()`                  |
 | 🟡 Partial | `emu`             | Implemented only `frameadvance(), framecount(), getsystemid()`                   |
 | 🟡 Partial | `gameinfo`        | Implemented only `getromhash()` and `getromname()`. Missing all database functions.                  |
-| 🟢 Full    | `input`           |                                                  |
-| 🟢 Full    | `memory`          |                                                  |
+| 🟢 Full    | `input`           | All functions implemented.                                                 |
+| 🟢 Full    | `memory`          | All functions implemented.                                                 |
 | 🟢 Full    | `mainmemory`      | Alias to `memory`                              |
 | 🟡 Partial | `client`          | Implemented `ispaused(), isturbo(), screenheight(), screenwidth(), bufferheight(),bufferwidth(), getversion(), pause(), unpause(), togglepause(), exit(), reboot_core(), closerom(), screenshot(), sleep(), getconfig(), transformPoint(), get_lua_engine()`   |
 | 🟡 Partial | `comm`            | Implemented only `httpget(), httppost(), httpput()`.  HTTP functions are non-blocking; no response body access.           |
@@ -133,6 +133,7 @@ Some stdlib functions can be disabled via the user setting `lua_scripts_sandboxe
  - `os.remove()`
  - `os.rename()`
  - `io.open()` is restricted to read-only access files in the same folder of the current content.
+
 
 # Debugging
 
