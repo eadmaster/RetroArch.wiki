@@ -127,7 +127,7 @@ end
 
 The full [Lua 5.3 stdlib](https://www.lua.org/manual/5.3/manual.html#6) is also available.
 
-Some stdlib functions can be disabled via the user setting `lua_scripts_sandboxed`, to prevent the execution of malicious scripts ([example](https://www.youtube.com/watch?v=LtGm7e9gd0Y&t=78s)):
+Some stdlib functions are disabled via the user setting `lua_scripts_sandboxed` (enabled by default), to prevent the execution of malicious scripts ([example](https://www.youtube.com/watch?v=LtGm7e9gd0Y&t=78s)):
 
  - `os.execute()`
  - `os.remove()`
